@@ -1,0 +1,326 @@
+@import "tailwindcss";
+
+/* =========================
+   Global Styles
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:Arial, Helvetica, sans-serif;
+
+  color:white;
+
+  background:
+  radial-gradient(circle at top,#1E3A8A 0%,#0F172A 30%,#020617 100%);
+
+  min-height:100vh;
+
+  overflow-x:hidden;
+
+}
+
+/* =========================
+   Scrollbar
+========================= */
+
+::-webkit-scrollbar{
+  width:10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#0F172A;
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:linear-gradient(
+      #2563EB,
+      #06B6D4
+  );
+
+  border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+  background:#38BDF8;
+
+}
+
+/* =========================
+   Glass Card
+========================= */
+
+.glass-card{
+
+  background:rgba(30,41,59,.55);
+
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  border-radius:22px;
+
+  box-shadow:
+  0 10px 35px rgba(0,0,0,.35),
+  inset 0 1px 0 rgba(255,255,255,.05);
+
+  transition:.35s;
+
+}
+
+.glass-card:hover{
+
+  transform:translateY(-6px);
+
+  border-color:rgba(56,189,248,.45);
+
+  box-shadow:
+
+  0 20px 45px rgba(37,99,235,.25),
+
+  0 0 25px rgba(6,182,212,.20);
+
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.glass-button{
+
+  background:linear-gradient(
+      135deg,
+      #2563EB,
+      #06B6D4
+  );
+
+  color:white;
+
+  border:none;
+
+  border-radius:14px;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.3s;
+
+}
+
+.glass-button:hover{
+
+  transform:scale(1.03);
+
+  box-shadow:
+
+  0 12px 30px rgba(37,99,235,.40);
+
+}
+
+.glass-button:active{
+
+  transform:scale(.98);
+
+}
+
+/* =========================
+   Inputs
+========================= */
+
+.glass-input{
+
+  width:100%;
+
+  background:rgba(255,255,255,.05);
+
+  color:white;
+
+  border:1px solid rgba(255,255,255,.08);
+
+  backdrop-filter:blur(12px);
+
+  border-radius:14px;
+
+  padding:14px;
+
+  transition:.3s;
+
+}
+
+.glass-input::placeholder{
+
+  color:#CBD5E1;
+
+}
+
+.glass-input:focus{
+
+  outline:none;
+
+  border-color:#38BDF8;
+
+  box-shadow:
+
+  0 0 18px rgba(56,189,248,.30);
+
+}
+
+/* =========================
+   Gradient Titles
+========================= */
+
+.glow-title{
+
+  background:linear-gradient(
+
+      90deg,
+
+      #38BDF8,
+
+      #818CF8,
+
+      #22D3EE
+
+  );
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+
+  font-weight:800;
+
+}
+
+/* =========================
+   Glow Border
+========================= */
+
+.glow-border{
+
+  border:1px solid rgba(59,130,246,.35);
+
+  box-shadow:
+
+  0 0 15px rgba(37,99,235,.18);
+
+}
+
+/* =========================
+   Fade Animation
+========================= */
+
+@keyframes fadeUp{
+
+  from{
+
+      opacity:0;
+
+      transform:translateY(20px);
+
+  }
+
+  to{
+
+      opacity:1;
+
+      transform:translateY(0);
+
+  }
+
+}
+
+.fade-up{
+
+  animation:fadeUp .6s ease;
+
+}
+
+/* =========================
+   Floating Animation
+========================= */
+
+@keyframes floating{
+
+  0%{
+
+      transform:translateY(0);
+
+  }
+
+  50%{
+
+      transform:translateY(-8px);
+
+  }
+
+  100%{
+
+      transform:translateY(0);
+
+  }
+
+}
+
+.floating{
+
+  animation:floating 3s ease-in-out infinite;
+
+}
+
+/* =========================
+   Pulse Glow
+========================= */
+
+@keyframes pulseGlow{
+
+  0%{
+
+      box-shadow:0 0 5px rgba(59,130,246,.2);
+
+  }
+
+  50%{
+
+      box-shadow:0 0 25px rgba(6,182,212,.45);
+
+  }
+
+  100%{
+
+      box-shadow:0 0 5px rgba(59,130,246,.2);
+
+  }
+
+}
+
+.pulse-glow{
+
+  animation:pulseGlow 2.5s infinite;
+
+}
+
+/* =========================
+   Selection
+========================= */
+
+::selection{
+
+  background:#2563EB;
+
+  color:white;
+
+}
